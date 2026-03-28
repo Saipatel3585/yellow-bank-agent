@@ -1,0 +1,11 @@
+{
+  "status": "success",
+  "details": {
+    "loanAccountId": "LA001",
+    "tenure": "20 years",
+    "interestRate": "8.5%",
+    "principalPending": "35,00,000",
+    "interestPending": "12,45,000",
+    "nominee": "Priya Sharma"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "loanAccounts": [
+    {
+      "loanAccountId": "a3f2c1d4-1234-5678-abcd-ef1234567890",
+      "loanType": "Home Loan",
+      "tenureMonths": 240,
+      "principalAmount": "45000.00",
+      "interestRate": "8.50%",
+      "status": "Active",
+      "originationDate": "2021-03-15T00:00:00.000Z",
+      "maturityDate": "2041-03-15T00:00:00.000Z",
+      "nextPaymentDate": "2026-04-01T00:00:00.000Z",
+      "lastPaymentAmount": "385.00",
+      "outstandingBalance": "38500.00",
+      "internalBankCode": "021000021",
+      "branchCode": "HYD42",
+      "auditDate": "2026-03-18T00:00:00.000Z",
+      "underwriterId": "b7e9d2a1-0000-1111-2222-333344445555",
+      "collateralType": "Real Estate"
+    },
+    {
+      "loanAccountId": "b7e9d2a1-9876-5432-dcba-098765432100",
+      "loanType": "Personal Loan",
+      "tenureMonths": 36,
+      "principalAmount": "15000.00",
+      "interestRate": "11.25%",
+      "status": "Active",
+      "originationDate": "2023-07-01T00:00:00.000Z",
+      "maturityDate": "2026-07-01T00:00:00.000Z",
+      "nextPaymentDate": "2026-04-01T00:00:00.000Z",
+      "lastPaymentAmount": "492.00",
+      "outstandingBalance": "5904.00",
+      "internalBankCode": "021000089",
+      "branchCode": "HYD42",
+      "auditDate": "2026-03-20T00:00:00.000Z",
+      "underwriterId": "c1d2e3f4-aaaa-bbbb-cccc-ddddeeeefffF",
+      "collateralType": "Unsecured"
+    }
+  ]
+}
